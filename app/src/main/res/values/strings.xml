@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Contacts V3</string>
+    <string name="title_contacts">Mes contacts</string>
+    <string name="title_detail">Fiche contact</string>
+    <string name="title_map">Carte du contact</string>
+    <string name="search_hint">Rechercher un contact</string>
+    <string name="search_clear">Effacer la recherche</string>
+    <string name="empty_list">Aucun contact enregistré.</string>
+    <string name="empty_search">Aucun contact ne correspond à votre recherche.</string>
+    <string name="photo_contact">Photo du contact</string>
+    <string name="contact_photo_description">Photo de %1$s</string>
+    <string name="nom">Nom</string>
+    <string name="prenom">Prénom</string>
+    <string name="telephone">Téléphone</string>
+    <string name="email">Adresse e-mail</string>
+    <string name="latitude">Latitude</string>
+    <string name="longitude">Longitude</string>
+    <string name="gps_section">Coordonnées GPS</string>
+    <string name="gps_help">Entre -90 et 90 pour la latitude, et -180 et 180 pour la longitude.</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="annuler">Annuler</string>
+    <string name="appeler">Appeler</string>
+    <string name="envoyer_email">Envoyer un e-mail</string>
+    <string name="galerie">Galerie</string>
+    <string name="camera">Caméra</string>
+    <string name="voir_carte">Voir sur la carte</string>
+    <string name="required_field">Ce champ est obligatoire.</string>
+    <string name="invalid_email">Saisissez une adresse e-mail valide.</string>
+    <string name="invalid_latitude">La latitude doit être comprise entre -90 et 90.</string>
+    <string name="invalid_longitude">La longitude doit être comprise entre -180 et 180.</string>
+    <string name="invalid_coordinates">Saisissez des nombres valides pour les coordonnées.</string>
+    <string name="incomplete_coordinates">Renseignez les deux coordonnées ou laissez les deux champs vides.</string>
+    <string name="contact_updated">Contact enregistré.</string>
+    <string name="contact_not_found">Contact introuvable.</string>
+    <string name="photo_saved">Photo mise à jour.</string>
+    <string name="photo_cancelled">Sélection de photo annulée.</string>
+    <string name="photo_error">Impossible de charger la photo sélectionnée.</string>
+    <string name="camera_cancelled">Prise de photo annulée.</string>
+    <string name="camera_unavailable">Aucune application caméra compatible n’est disponible.</string>
+    <string name="camera_error">La caméra n’a pas pu être utilisée.</string>
+    <string name="dial_unavailable">Aucune application téléphonique compatible n’est disponible.</string>
+    <string name="email_unavailable">Aucune application de messagerie compatible n’est disponible.</string>
+    <string name="no_gps">Ce contact ne possède pas de coordonnées GPS valides.</string>
+    <string name="map_key_missing">Clé Google Maps non configurée. Ajoutez MAPS_API_KEY dans local.properties, puis relancez l’application.</string>
+    <string name="map_error">Impossible d’afficher la carte Google Maps.</string>
+
+    <plurals name="contacts_count">
+        <item quantity="one">%1$d contact</item>
+        <item quantity="other">%1$d contacts</item>
+    </plurals>
+</resources>
